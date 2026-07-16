@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(baixados.jfif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    margin-top: 10%;
+    flex-direction: column;
+}
+
+textarea {
+    resize: none;
+    margin: 6px;
+}
+
+button {
+    width: 100%;
+    max-width: 300px;
+    padding: 5px;
+    margin: 1px;
+}
